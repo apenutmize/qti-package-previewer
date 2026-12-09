@@ -394,7 +394,9 @@ export default {
     </details>
 
     <footer class="foot">
-      <p>apenutmize QTI 3 package previewer v{{ appVersion }} · MIT licence. Built with open source components:</p>
+      <p>apenutmize QTI 3 package previewer v{{ appVersion }} · MIT licence ·
+        <a href="https://github.com/apenutmize/qti-package-previewer" target="_blank" rel="noopener noreferrer">Source on GitHub</a>.
+        Built with open source components:</p>
       <ul>
         <li v-for="c in components" :key="c.name">
           <a :href="c.url" target="_blank" rel="noopener noreferrer">{{ c.title }}</a>
