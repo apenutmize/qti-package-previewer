@@ -1,0 +1,15 @@
+# Installed dependencies and build output contain third-party players
+# (Amp-up.io, Cito); they are not redistributed from this repository.
+node_modules/
+dist/
+
+# Copied from the Amp-up.io player package by scripts/copy-assets.mjs
+public/assets/
+
+# Test material: never commit packages (they may be client content)
+public/samples/
+*.zip
+*.log
+
+# Local tooling
+.claude/

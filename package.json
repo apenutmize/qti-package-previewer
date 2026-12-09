@@ -1,0 +1,27 @@
+{
+  "name": "apenutmize-qti-package-previewer",
+  "private": true,
+  "license": "MIT",
+  "description": "Local previewer for QTI 3 items and packages, using the Amp-up.io or Cito player (installed from npm, not bundled in this repository).",
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-assets.mjs",
+    "predev": "node scripts/copy-assets.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-assets.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@citolab/qti-components": "^9.6.2",
+    "jszip": "^3.10.1",
+    "qti3-item-player-vue3": "^0.2.21",
+    "qti3-test-vue3": "^0.1.4",
+    "vue": "^3.4.34"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.5",
+    "vite": "^5.4.0"
+  }
+}
