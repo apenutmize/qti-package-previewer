@@ -403,7 +403,8 @@ export default {
           <span class="dim">{{ ' — ' + c.name + ' ' + c.version + ' · ' + c.license }}</span>
         </li>
       </ul>
-      <p class="dim">Not affiliated with Amp-up.io, Cito or the other projects. Their licences apply to their components.</p>
+      <p class="dim">Not affiliated with Amp-up.io, Cito or the other projects. Their licences apply to their components.
+        <a href="/third-party-notices.html" target="_blank">Third-party notices and licences</a></p>
     </footer>
   </div>
 </template>

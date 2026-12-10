@@ -114,6 +114,10 @@ its package into `public/assets` (git-ignored).
 | [`@citolab/qti-components`](https://github.com/Citolab/qti-components) | GPL-3.0-only |
 | Vue, Vite, JSZip, Lit | MIT / BSD-3-Clause |
 
+`scripts/third-party-notices.mjs` writes the licence texts of everything a build
+serves to `public/third-party-notices.html`, linked from the page footer. It runs
+on install, `dev` and `build`.
+
 A build of this app (`dist/`) **does** contain these libraries. Anyone who
 distributes such a build must meet their licences, and for Cito that means
 GPL-3.0 for the distributed build. Amp-up.io and Cito are names of their

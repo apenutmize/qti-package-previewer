@@ -6,10 +6,10 @@
   "version": "0.2.0",
   "type": "module",
   "scripts": {
-    "postinstall": "node scripts/copy-assets.mjs",
-    "predev": "node scripts/copy-assets.mjs",
+    "postinstall": "node scripts/copy-assets.mjs && node scripts/third-party-notices.mjs",
+    "predev": "node scripts/copy-assets.mjs && node scripts/third-party-notices.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/copy-assets.mjs",
+    "prebuild": "node scripts/copy-assets.mjs && node scripts/third-party-notices.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },
